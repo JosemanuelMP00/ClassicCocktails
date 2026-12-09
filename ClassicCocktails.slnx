@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ClassicCocktails.Api/ClassicCocktails.Api.csproj" />
+    <Project Path="src/ClassicCocktails.Application/ClassicCocktails.Application.csproj" />
+    <Project Path="src/ClassicCocktails.Domain/ClassicCocktails.Domain.csproj" />
+    <Project Path="src/ClassicCocktails.Infrastructure/ClassicCocktails.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
