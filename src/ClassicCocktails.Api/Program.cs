@@ -1,6 +1,12 @@
+using ClassicCocktails.Infrastructure;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
+var connectionString = builder.Configuration.GetConnectionString("ClassicCocktails")
+    ?? throw new InvalidOperationException("Connection String 'ClassicCocktails' not found. Configure it with User Secrets ");
+
+builder.Services.AddInfrastructure(connectionString);
 
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
