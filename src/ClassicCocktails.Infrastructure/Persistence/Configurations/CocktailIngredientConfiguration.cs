@@ -11,7 +11,7 @@ namespace ClassicCocktails.Infrastructure.Persistence.Configurations
     {
         public void Configure(EntityTypeBuilder<CocktailIngredient> builder)
         {
-            builder.HasIndex(ci => new { ci.CocktailId, ci.IngredientId }).IsUnique();
+            builder.HasKey(ci => new { ci.CocktailId, ci.IngredientId });
 
             builder.Property(ci => ci.Amount).HasPrecision(6, 2);
             builder.Property(ci => ci.Unit).HasMaxLength(10);

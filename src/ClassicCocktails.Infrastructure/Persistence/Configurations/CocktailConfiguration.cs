@@ -13,6 +13,9 @@ namespace ClassicCocktails.Infrastructure.Persistence.Configurations
         {
             builder.HasIndex(c => c.Name).IsUnique();
 
+            builder.Property(c => c.ServiceNote).HasMaxLength(200);
+            builder.Property(c => c.IsChilean).HasDefaultValue(false);
+
             builder
                 .HasOne(c => c.Family)
                 .WithMany(f => f.Cocktails)

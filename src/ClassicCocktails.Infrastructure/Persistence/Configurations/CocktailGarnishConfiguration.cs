@@ -7,11 +7,11 @@ using System.Text;
 
 namespace ClassicCocktails.Infrastructure.Persistence.Configurations
 {
-    public class CocktailGarnishesConfiguration : IEntityTypeConfiguration<CocktailGarnish>
+    public class CocktailGarnishConfiguration : IEntityTypeConfiguration<CocktailGarnish>
     {
         public void Configure(EntityTypeBuilder<CocktailGarnish> builder)
         {
-            builder.HasIndex(cg => new { cg.CocktailId, cg.GarnishId }).IsUnique();
+            builder.HasKey(cg => new { cg.CocktailId, cg.GarnishId });
 
             builder
                 .HasOne(cg => cg.Cocktail)

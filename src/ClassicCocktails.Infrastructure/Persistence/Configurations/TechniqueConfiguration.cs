@@ -7,7 +7,7 @@ using System.Text;
 
 namespace ClassicCocktails.Infrastructure.Persistence.Configurations
 {
-    public class TechniquesConfiguration : IEntityTypeConfiguration<Technique>
+    public class TechniqueConfiguration : IEntityTypeConfiguration<Technique>
     {
         public void Configure(EntityTypeBuilder<Technique> builder)
         {

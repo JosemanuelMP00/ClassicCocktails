@@ -11,7 +11,7 @@ namespace ClassicCocktails.Infrastructure.Persistence.Configurations
     {
         public void Configure(EntityTypeBuilder<BaseIngredient> builder)
         {
-            builder.HasIndex(bi => new { bi.BaseId, bi.IngredientId }).IsUnique();
+            builder.HasKey(bi => new { bi.BaseId, bi.IngredientId });
 
             builder
                 .HasOne(bi => bi.Base)
