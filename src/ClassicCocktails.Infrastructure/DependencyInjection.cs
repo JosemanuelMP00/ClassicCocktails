@@ -1,4 +1,5 @@
 ﻿using ClassicCocktails.Infrastructure.Persistence;
+using ClassicCocktails.Infrastructure.Persistence.Seed;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using System;
@@ -11,9 +12,12 @@ namespace ClassicCocktails.Infrastructure
     {
         public static IServiceCollection AddInfrastructure(this IServiceCollection services, string connectionString) 
         {
-            services.AddDbContext<ClassicCocktailsDbContext>(options => 
+            services.AddDbContext<ClassicCocktailsDbContext>(options =>
                 options.UseNpgsql(connectionString)
-                       .UseSnakeCaseNamingConvention());
+                       .UseSnakeCaseNamingConvention()
+                       .UseSeeding((context, _) => ClassicCocktailsSeeder.Seed(context))
+                       .UseAsyncSeeding((context, _, cancellationToken) =>
+                            ClassicCocktailsSeeder.SeedAsync(context, cancellationToken)));
 
             return services;
         }
