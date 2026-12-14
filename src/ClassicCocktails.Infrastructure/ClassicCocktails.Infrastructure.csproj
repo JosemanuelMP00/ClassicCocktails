@@ -7,6 +7,14 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Persistence\Seed\data-cocktails.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Persistence\Seed\data-cocktails.json" LogicalName="data-cocktails.json" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\ClassicCocktails.Application\ClassicCocktails.Application.csproj" />
   </ItemGroup>
 

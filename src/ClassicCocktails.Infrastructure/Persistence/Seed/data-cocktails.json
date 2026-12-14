@@ -1,0 +1,1681 @@
+{
+  "categories": [
+    "Destilados",
+    "Frescos y dulces",
+    "Licores y amargos",
+    "Burbujas, vinos y mixers"
+  ],
+  "ingredients": [
+    {
+      "name": "Pisco",
+      "category": "Destilados"
+    },
+    {
+      "name": "Gin",
+      "category": "Destilados"
+    },
+    {
+      "name": "Vodka",
+      "category": "Destilados"
+    },
+    {
+      "name": "Ron",
+      "category": "Destilados"
+    },
+    {
+      "name": "Whisky",
+      "category": "Destilados"
+    },
+    {
+      "name": "Tequila",
+      "category": "Destilados"
+    },
+    {
+      "name": "Coñac",
+      "category": "Destilados"
+    },
+    {
+      "name": "Cachaça",
+      "category": "Destilados"
+    },
+    {
+      "name": "Aguardiente",
+      "category": "Destilados"
+    },
+    {
+      "name": "Limón",
+      "category": "Frescos y dulces"
+    },
+    {
+      "name": "Azúcar",
+      "category": "Frescos y dulces"
+    },
+    {
+      "name": "Clara de huevo",
+      "category": "Frescos y dulces"
+    },
+    {
+      "name": "Menta",
+      "category": "Frescos y dulces"
+    },
+    {
+      "name": "Frutillas",
+      "category": "Frescos y dulces"
+    },
+    {
+      "name": "Jugo de naranja",
+      "category": "Frescos y dulces"
+    },
+    {
+      "name": "Café espresso",
+      "category": "Frescos y dulces"
+    },
+    {
+      "name": "Leche",
+      "category": "Frescos y dulces"
+    },
+    {
+      "name": "Helado de piña",
+      "category": "Frescos y dulces"
+    },
+    {
+      "name": "Crema",
+      "category": "Frescos y dulces"
+    },
+    {
+      "name": "Granadina",
+      "category": "Frescos y dulces"
+    },
+    {
+      "name": "Canela",
+      "category": "Frescos y dulces"
+    },
+    {
+      "name": "Vermut rojo",
+      "category": "Licores y amargos"
+    },
+    {
+      "name": "Vermut seco",
+      "category": "Licores y amargos"
+    },
+    {
+      "name": "Campari",
+      "category": "Licores y amargos"
+    },
+    {
+      "name": "Aperol",
+      "category": "Licores y amargos"
+    },
+    {
+      "name": "Triple sec",
+      "category": "Licores y amargos"
+    },
+    {
+      "name": "Aperitivo Ramazzotti",
+      "category": "Licores y amargos"
+    },
+    {
+      "name": "Licor de saúco",
+      "category": "Licores y amargos"
+    },
+    {
+      "name": "Amargo de Angostura",
+      "category": "Licores y amargos"
+    },
+    {
+      "name": "Fernet",
+      "category": "Licores y amargos"
+    },
+    {
+      "name": "Licor de café",
+      "category": "Licores y amargos"
+    },
+    {
+      "name": "Soda",
+      "category": "Burbujas, vinos y mixers"
+    },
+    {
+      "name": "Agua tónica",
+      "category": "Burbujas, vinos y mixers"
+    },
+    {
+      "name": "Ginger beer",
+      "category": "Burbujas, vinos y mixers"
+    },
+    {
+      "name": "Bebida cola",
+      "category": "Burbujas, vinos y mixers"
+    },
+    {
+      "name": "Espumante",
+      "category": "Burbujas, vinos y mixers"
+    },
+    {
+      "name": "Vino tinto",
+      "category": "Burbujas, vinos y mixers"
+    },
+    {
+      "name": "Pipeño",
+      "category": "Burbujas, vinos y mixers"
+    },
+    {
+      "name": "Jugo de arándano",
+      "category": "Burbujas, vinos y mixers"
+    }
+  ],
+  "glasses": [
+    "Copa coupe",
+    "Vaso corto",
+    "Vaso largo",
+    "Copa martini",
+    "Taza de cobre",
+    "Copa de vino",
+    "Copa flauta",
+    "Copa balón",
+    "Vaso grande",
+    "Jarra"
+  ],
+  "techniques": [
+    "Directo",
+    "Agitado",
+    "Dry shake",
+    "Revuelto",
+    "Macerado",
+    "Preparación cocida"
+  ],
+  "families": [
+    "Sour",
+    "Collins y Smash",
+    "Daisy",
+    "Mule",
+    "Spritz y burbujas",
+    "Amargos italianos",
+    "Old Fashioned y revueltos",
+    "Highballs",
+    "Clásicos chilenos",
+    "Clásicos modernos"
+  ],
+  "garnishes": [
+    "Gotas de Angostura",
+    "Cereza",
+    "Piel de naranja",
+    "Rueda de limón",
+    "Ramita de menta",
+    "Gajo de limón",
+    "Borde de sal",
+    "Borde de azúcar",
+    "Piel de limón",
+    "Rueda de naranja",
+    "Aceituna",
+    "Granos de café",
+    "Canela"
+  ],
+  "bases": [
+    {
+      "name": "Sour",
+      "description": "La familia más famosa de la coctelería: destilado + cítrico + dulce. Proporción para memorizar: 2 : 1 : 1 (por ejemplo 60 / 30 / 20 ml).",
+      "ingredients": [
+        "Limón",
+        "Azúcar"
+      ]
+    },
+    {
+      "name": "Collins",
+      "description": "Un sour alargado con soda y servido en vaso largo con mucho hielo. Refrescante y fácil de tomar.",
+      "ingredients": [
+        "Limón",
+        "Azúcar",
+        "Soda"
+      ]
+    },
+    {
+      "name": "Smash",
+      "description": "Un sour con hierbas maceradas, casi siempre menta, servido con hielo picado.",
+      "ingredients": [
+        "Limón",
+        "Azúcar",
+        "Menta"
+      ]
+    },
+    {
+      "name": "Daisy",
+      "description": "Destilado + cítrico + licor de naranja, que reemplaza al azúcar. Curiosidad: «margarita» es «daisy» en español.",
+      "ingredients": [
+        "Limón",
+        "Triple sec"
+      ]
+    },
+    {
+      "name": "Mule",
+      "description": "Ginger beer + limón: picante, ácido y refrescante. Cada destilado le pone su apellido.",
+      "ingredients": [
+        "Ginger beer",
+        "Limón"
+      ]
+    },
+    {
+      "name": "Spritz",
+      "description": "Espumante + soda: la base burbujeante del aperitivo italiano. Le falta el amargo que le da color.",
+      "ingredients": [
+        "Espumante",
+        "Soda"
+      ]
+    },
+    {
+      "name": "Azúcar amargado",
+      "description": "Azúcar + amargo de Angostura: la mitad de la definición original de «cocktail» (1806): destilado, azúcar, agua y amargos.",
+      "ingredients": [
+        "Azúcar",
+        "Amargo de Angostura"
+      ]
+    },
+    {
+      "name": "Café con leche",
+      "description": "Café con leche endulzado y especiado con canela, clavo y cáscara de naranja. En Navidad, en Chile, le falta algo fuerte.",
+      "ingredients": [
+        "Leche",
+        "Café espresso"
+      ]
+    }
+  ],
+  "cocktails": [
+    {
+      "name": "Pisco Sour",
+      "family": "Sour",
+      "glass": "Copa coupe",
+      "technique": "Agitado",
+      "isServedOnIce": false,
+      "isChilean": true,
+      "serviceNote": "Se bate con hielo y se cuela a la copa. También se prepara licuado con hielo.",
+      "history": "Chile y Perú lo reclaman como propio. En Chile se cita a Elliot Stubb, un mayordomo inglés que en 1872 habría mezclado pisco, limón y azúcar en Iquique (entonces territorio peruano). En Perú se atribuye a Víctor Morris en su bar de Lima, en los años 20. La versión chilena es la más simple: sin clara ni amargo.",
+      "ingredients": [
+        {
+          "ingredient": "Pisco",
+          "amount": 90,
+          "unit": "ml",
+          "note": "35° o 40°"
+        },
+        {
+          "ingredient": "Limón",
+          "amount": 30,
+          "unit": "ml",
+          "note": "jugo, ideal limón de Pica"
+        },
+        {
+          "ingredient": "Azúcar",
+          "amount": 2,
+          "unit": "cdta",
+          "note": "azúcar flor"
+        }
+      ],
+      "garnishes": []
+    },
+    {
+      "name": "Pisco Sour peruano",
+      "family": "Sour",
+      "glass": "Copa coupe",
+      "technique": "Dry shake",
+      "isServedOnIce": false,
+      "isChilean": false,
+      "serviceNote": "Dry shake: se agita sin hielo para montar la espuma de la clara, luego con hielo, y se cuela a la copa.",
+      "history": "Se popularizó en el Morris’ Bar de Lima en los años 20. A su bartender Mario Bruiget se le atribuye haber sumado la clara de huevo y las gotas de amargo que hoy lo distinguen de la versión chilena.",
+      "ingredients": [
+        {
+          "ingredient": "Pisco",
+          "amount": 60,
+          "unit": "ml",
+          "note": "quebranta"
+        },
+        {
+          "ingredient": "Limón",
+          "amount": 30,
+          "unit": "ml",
+          "note": "jugo"
+        },
+        {
+          "ingredient": "Azúcar",
+          "amount": 20,
+          "unit": "ml",
+          "note": "como jarabe simple"
+        },
+        {
+          "ingredient": "Clara de huevo",
+          "amount": 1
+        },
+        {
+          "ingredient": "Amargo de Angostura",
+          "amount": 3,
+          "unit": "gotas"
+        }
+      ],
+      "garnishes": [
+        "Gotas de Angostura"
+      ]
+    },
+    {
+      "name": "Whiskey Sour",
+      "family": "Sour",
+      "glass": "Vaso corto",
+      "technique": "Agitado",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con hielo en vaso corto (o sin hielo en coupe)",
+      "history": "Uno de los sours más antiguos: ya aparece impreso en Estados Unidos hacia 1870. Su receta es la plantilla de toda la familia: destilado, cítrico y dulce.",
+      "ingredients": [
+        {
+          "ingredient": "Whisky",
+          "amount": 45,
+          "unit": "ml",
+          "note": "bourbon"
+        },
+        {
+          "ingredient": "Limón",
+          "amount": 25,
+          "unit": "ml",
+          "note": "jugo"
+        },
+        {
+          "ingredient": "Azúcar",
+          "amount": 20,
+          "unit": "ml",
+          "note": "como jarabe simple"
+        },
+        {
+          "ingredient": "Clara de huevo",
+          "isOptional": true
+        }
+      ],
+      "garnishes": [
+        "Cereza",
+        "Piel de naranja"
+      ]
+    },
+    {
+      "name": "Daiquirí",
+      "family": "Sour",
+      "glass": "Copa coupe",
+      "technique": "Agitado",
+      "isServedOnIce": false,
+      "isChilean": false,
+      "serviceNote": "Se bate y se cuela a la copa fría",
+      "history": "Nació en Cuba, cerca de la mina Daiquirí, alrededor de 1898; se atribuye al ingeniero estadounidense Jennings Cox. El bar El Floridita de La Habana lo hizo famoso y Hemingway fue uno de sus fanáticos.",
+      "ingredients": [
+        {
+          "ingredient": "Ron",
+          "amount": 60,
+          "unit": "ml",
+          "note": "blanco"
+        },
+        {
+          "ingredient": "Limón",
+          "amount": 20,
+          "unit": "ml",
+          "note": "jugo"
+        },
+        {
+          "ingredient": "Azúcar",
+          "amount": 15,
+          "unit": "ml",
+          "note": "como jarabe simple"
+        }
+      ],
+      "garnishes": [
+        "Rueda de limón"
+      ]
+    },
+    {
+      "name": "Caipirinha",
+      "family": "Sour",
+      "glass": "Vaso corto",
+      "technique": "Macerado",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Se macera en el mismo vaso y se sirve con hielo picado.",
+      "history": "El cóctel nacional de Brasil, hecho con cachaça, un destilado de jugo de caña de azúcar. Se cuenta que nació en São Paulo como remedio casero con limón, ajo y miel, y que con los años perdió el ajo y ganó el azúcar.",
+      "ingredients": [
+        {
+          "ingredient": "Cachaça",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Limón",
+          "amount": 0.5,
+          "note": "en cascos"
+        },
+        {
+          "ingredient": "Azúcar",
+          "amount": 2,
+          "unit": "cdta"
+        }
+      ],
+      "garnishes": []
+    },
+    {
+      "name": "Tom Collins",
+      "family": "Collins y Smash",
+      "glass": "Vaso largo",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con mucho hielo, en vaso largo. También se agita y se completa con soda.",
+      "history": "En 1874 se volvió viral en Nueva York la broma del «Tom Collins»: le decías a alguien que un tal Tom Collins andaba hablando mal de él en el bar de la esquina. Los bares aprovecharon el chiste y bautizaron así este sour alargado con soda.",
+      "ingredients": [
+        {
+          "ingredient": "Gin",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Limón",
+          "amount": 30,
+          "unit": "ml",
+          "note": "jugo"
+        },
+        {
+          "ingredient": "Azúcar",
+          "amount": 15,
+          "unit": "ml",
+          "note": "como jarabe simple"
+        },
+        {
+          "ingredient": "Soda",
+          "amount": 60,
+          "unit": "ml"
+        }
+      ],
+      "garnishes": [
+        "Rueda de limón",
+        "Cereza"
+      ]
+    },
+    {
+      "name": "Whiskey Smash",
+      "family": "Collins y Smash",
+      "glass": "Vaso corto",
+      "technique": "Macerado",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Se macera, se agita y se sirve con hielo picado.",
+      "history": "Aparece en el manual de Jerry Thomas de 1887, considerado el padre de la coctelería moderna. Dale DeGroff lo revivió en Nueva York en los 2000 con limón macerado.",
+      "ingredients": [
+        {
+          "ingredient": "Whisky",
+          "amount": 60,
+          "unit": "ml",
+          "note": "bourbon"
+        },
+        {
+          "ingredient": "Limón",
+          "amount": 0.5,
+          "note": "en cascos"
+        },
+        {
+          "ingredient": "Azúcar",
+          "amount": 20,
+          "unit": "ml",
+          "note": "como jarabe simple"
+        },
+        {
+          "ingredient": "Menta",
+          "amount": 3,
+          "unit": "hojas"
+        }
+      ],
+      "garnishes": [
+        "Ramita de menta"
+      ]
+    },
+    {
+      "name": "Mojito",
+      "family": "Collins y Smash",
+      "glass": "Vaso largo",
+      "technique": "Macerado",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Se macera la menta en el vaso. Con hielo, en vaso largo.",
+      "history": "Cubano hasta la médula. Se dice que su antepasado es el «Draque», una mezcla de aguardiente, menta y limón asociada al corsario Francis Drake en el siglo XVI. En el fondo es un smash de ron alargado con soda.",
+      "ingredients": [
+        {
+          "ingredient": "Ron",
+          "amount": 45,
+          "unit": "ml",
+          "note": "blanco"
+        },
+        {
+          "ingredient": "Limón",
+          "amount": 20,
+          "unit": "ml",
+          "note": "jugo"
+        },
+        {
+          "ingredient": "Azúcar",
+          "amount": 2,
+          "unit": "cdta"
+        },
+        {
+          "ingredient": "Menta",
+          "amount": 6,
+          "unit": "hojas"
+        },
+        {
+          "ingredient": "Soda",
+          "note": "para completar"
+        }
+      ],
+      "garnishes": [
+        "Ramita de menta",
+        "Gajo de limón"
+      ]
+    },
+    {
+      "name": "Margarita",
+      "family": "Daisy",
+      "glass": "Copa coupe",
+      "technique": "Agitado",
+      "isServedOnIce": false,
+      "isChilean": false,
+      "serviceNote": "Se bate y se cuela (también existe con hielo)",
+      "history": "«Margarita» es «daisy» en español: es literalmente un Tequila Daisy. Hay decenas de historias sobre su creación, en México o en la frontera con Estados Unidos entre los años 30 y 40, y ninguna está comprobada.",
+      "ingredients": [
+        {
+          "ingredient": "Tequila",
+          "amount": 50,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Triple sec",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Limón",
+          "amount": 15,
+          "unit": "ml",
+          "note": "jugo"
+        }
+      ],
+      "garnishes": [
+        "Borde de sal",
+        "Gajo de limón"
+      ]
+    },
+    {
+      "name": "Sidecar",
+      "family": "Daisy",
+      "glass": "Copa coupe",
+      "technique": "Agitado",
+      "isServedOnIce": false,
+      "isChilean": false,
+      "serviceNote": "Se bate y se cuela a la copa",
+      "history": "Nacido en París después de la Primera Guerra Mundial. El Ritz y el Harry’s New York Bar se disputan su autoría; la leyenda habla de un capitán que llegaba al bar en el sidecar de una moto.",
+      "ingredients": [
+        {
+          "ingredient": "Coñac",
+          "amount": 50,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Triple sec",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Limón",
+          "amount": 20,
+          "unit": "ml",
+          "note": "jugo"
+        }
+      ],
+      "garnishes": [
+        "Borde de azúcar",
+        "Piel de naranja"
+      ]
+    },
+    {
+      "name": "White Lady",
+      "family": "Daisy",
+      "glass": "Copa coupe",
+      "technique": "Agitado",
+      "isServedOnIce": false,
+      "isChilean": false,
+      "serviceNote": "Se bate y se cuela a la copa",
+      "history": "Se atribuye a Harry MacElhone: primero en Londres, en 1919, con crema de menta, y luego con gin en su Harry’s New York Bar de París. Es, en la práctica, un Sidecar de gin.",
+      "ingredients": [
+        {
+          "ingredient": "Gin",
+          "amount": 40,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Triple sec",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Limón",
+          "amount": 20,
+          "unit": "ml",
+          "note": "jugo"
+        },
+        {
+          "ingredient": "Clara de huevo",
+          "isOptional": true
+        }
+      ],
+      "garnishes": [
+        "Piel de limón"
+      ]
+    },
+    {
+      "name": "Kamikaze",
+      "family": "Daisy",
+      "glass": "Copa coupe",
+      "technique": "Agitado",
+      "isServedOnIce": false,
+      "isChilean": false,
+      "serviceNote": "Se bate y se cuela",
+      "history": "Hijo de los años 70 y 80, popular sobre todo como shot. Sus partes iguales lo hacen fácil de recordar.",
+      "ingredients": [
+        {
+          "ingredient": "Vodka",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Triple sec",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Limón",
+          "amount": 30,
+          "unit": "ml",
+          "note": "jugo"
+        }
+      ],
+      "garnishes": [
+        "Rueda de limón"
+      ]
+    },
+    {
+      "name": "Cosmopolitan",
+      "family": "Daisy",
+      "glass": "Copa martini",
+      "technique": "Agitado",
+      "isServedOnIce": false,
+      "isChilean": false,
+      "serviceNote": "Se bate y se cuela a la copa fría",
+      "history": "Varios bartenders lo reclaman; Toby Cecchini fijó la receta moderna en Nueva York en 1988. La serie «Sex and the City» lo convirtió en ícono de los 90.",
+      "ingredients": [
+        {
+          "ingredient": "Vodka",
+          "amount": 40,
+          "unit": "ml",
+          "note": "cítrico"
+        },
+        {
+          "ingredient": "Triple sec",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Limón",
+          "amount": 15,
+          "unit": "ml",
+          "note": "jugo"
+        },
+        {
+          "ingredient": "Jugo de arándano",
+          "amount": 30,
+          "unit": "ml"
+        }
+      ],
+      "garnishes": [
+        "Piel de naranja"
+      ]
+    },
+    {
+      "name": "Moscow Mule",
+      "family": "Mule",
+      "glass": "Taza de cobre",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con mucho hielo",
+      "history": "Los Ángeles, 1941: un vendedor de vodka Smirnoff, el dueño del bar Cock ’n’ Bull (que no lograba vender su ginger beer) y una vendedora de tazas de cobre unieron fuerzas. La taza fue el gran truco de marketing.",
+      "ingredients": [
+        {
+          "ingredient": "Vodka",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Ginger beer",
+          "amount": 120,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Limón",
+          "amount": 10,
+          "unit": "ml",
+          "note": "jugo"
+        }
+      ],
+      "garnishes": [
+        "Rueda de limón"
+      ]
+    },
+    {
+      "name": "Chilcano",
+      "family": "Mule",
+      "glass": "Vaso largo",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con hielo, en vaso largo",
+      "history": "El highball del pisco en Perú. Se cree que viene del «buongusto» de inmigrantes italianos que mezclaban grappa con ginger ale; con pisco nació el Chilcano. Su nombre recuerda a un caldo de pescado conocido como «levanta muertos».",
+      "ingredients": [
+        {
+          "ingredient": "Pisco",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Ginger beer",
+          "amount": 120,
+          "unit": "ml",
+          "note": "o ginger ale"
+        },
+        {
+          "ingredient": "Limón",
+          "amount": 15,
+          "unit": "ml",
+          "note": "jugo"
+        },
+        {
+          "ingredient": "Amargo de Angostura",
+          "unit": "gotas"
+        }
+      ],
+      "garnishes": [
+        "Rueda de limón",
+        "Gotas de Angostura"
+      ]
+    },
+    {
+      "name": "Dark ’n’ Stormy",
+      "family": "Mule",
+      "glass": "Vaso largo",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con hielo, en vaso largo, con el ron flotando arriba.",
+      "history": "Cóctel nacional de las Bermudas, ligado al ron Gosling’s. Cuentan que un marinero comparó su color con un cielo de tormenta.",
+      "ingredients": [
+        {
+          "ingredient": "Ron",
+          "amount": 60,
+          "unit": "ml",
+          "note": "oscuro"
+        },
+        {
+          "ingredient": "Ginger beer",
+          "amount": 100,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Limón",
+          "note": "a gusto"
+        }
+      ],
+      "garnishes": [
+        "Gajo de limón"
+      ]
+    },
+    {
+      "name": "Kentucky Mule",
+      "family": "Mule",
+      "glass": "Taza de cobre",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con mucho hielo",
+      "history": "La versión con bourbon del Mule: cambia la neutralidad del vodka por notas de vainilla y madera. Así funciona la familia: cada destilado le pone su apellido.",
+      "ingredients": [
+        {
+          "ingredient": "Whisky",
+          "amount": 50,
+          "unit": "ml",
+          "note": "bourbon"
+        },
+        {
+          "ingredient": "Ginger beer",
+          "amount": 120,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Limón",
+          "amount": 15,
+          "unit": "ml",
+          "note": "jugo"
+        }
+      ],
+      "garnishes": [
+        "Gajo de limón",
+        "Ramita de menta"
+      ]
+    },
+    {
+      "name": "Aperol Spritz",
+      "family": "Spritz y burbujas",
+      "glass": "Copa de vino",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con hielo, en copa de vino",
+      "history": "El spritz nace en el Véneto del siglo XIX, cuando soldados austriacos «salpicaban» (spritzen) con agua el vino local. El Aperol (Padua, 1919) llegó después, y en los 2000 la receta 3-2-1 lo volvió un fenómeno mundial.",
+      "ingredients": [
+        {
+          "ingredient": "Espumante",
+          "amount": 90,
+          "unit": "ml",
+          "note": "prosecco"
+        },
+        {
+          "ingredient": "Aperol",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Soda",
+          "amount": 30,
+          "unit": "ml"
+        }
+      ],
+      "garnishes": [
+        "Rueda de naranja"
+      ]
+    },
+    {
+      "name": "Campari Spritz",
+      "family": "Spritz y burbujas",
+      "glass": "Copa de vino",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con hielo, en copa de vino",
+      "history": "El mismo esquema 3-2-1, pero con Campari: más amargo, más intenso y menos dulce que el Aperol.",
+      "ingredients": [
+        {
+          "ingredient": "Espumante",
+          "amount": 90,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Campari",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Soda",
+          "amount": 30,
+          "unit": "ml"
+        }
+      ],
+      "garnishes": [
+        "Rueda de naranja"
+      ]
+    },
+    {
+      "name": "Ramazzotti Spritz",
+      "family": "Spritz y burbujas",
+      "glass": "Copa de vino",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con hielo, en copa de vino",
+      "history": "La casa Ramazzotti nació en Milán en 1815 con su famoso amaro. Sus aperitivos rosado y violeta llegaron para competir en la era del spritz y se volvieron habituales en las terrazas chilenas.",
+      "ingredients": [
+        {
+          "ingredient": "Espumante",
+          "amount": 90,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Aperitivo Ramazzotti",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Soda",
+          "amount": 30,
+          "unit": "ml"
+        }
+      ],
+      "garnishes": [
+        "Rueda de naranja"
+      ]
+    },
+    {
+      "name": "Hugo",
+      "family": "Clásicos modernos",
+      "glass": "Copa de vino",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con hielo, en copa de vino",
+      "history": "Un clásico moderno: lo creó el bartender Roland Gruber en el Tirol del Sur (Italia) en 2005, como alternativa más floral y fresca al spritz.",
+      "ingredients": [
+        {
+          "ingredient": "Espumante",
+          "amount": 120,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Licor de saúco",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Soda",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Menta",
+          "unit": "hojas"
+        }
+      ],
+      "garnishes": [
+        "Ramita de menta",
+        "Rueda de limón"
+      ]
+    },
+    {
+      "name": "Mimosa",
+      "family": "Spritz y burbujas",
+      "glass": "Copa flauta",
+      "technique": "Directo",
+      "isServedOnIce": false,
+      "isChilean": false,
+      "serviceNote": "Sin hielo, ambos ingredientes bien fríos",
+      "history": "Se atribuye a Frank Meier, del Hotel Ritz de París, en 1925. Su nombre viene de la flor de mimosa, amarilla como el trago. Es el rey del brunch.",
+      "ingredients": [
+        {
+          "ingredient": "Espumante",
+          "amount": 75,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Jugo de naranja",
+          "amount": 75,
+          "unit": "ml"
+        }
+      ],
+      "garnishes": [
+        "Piel de naranja"
+      ]
+    },
+    {
+      "name": "Champagne Cocktail",
+      "family": "Spritz y burbujas",
+      "glass": "Copa flauta",
+      "technique": "Directo",
+      "isServedOnIce": false,
+      "isChilean": false,
+      "serviceNote": "Sin hielo, en copa flauta",
+      "history": "Ya aparece en el manual de Jerry Thomas de 1862. Es la misma idea del Old Fashioned (azúcar y amargos) pero con burbujas: el terrón suelta finas cadenas de burbujas.",
+      "ingredients": [
+        {
+          "ingredient": "Azúcar",
+          "amount": 1,
+          "unit": "terrón",
+          "note": "empapado en Angostura"
+        },
+        {
+          "ingredient": "Amargo de Angostura",
+          "note": "para empapar el terrón"
+        },
+        {
+          "ingredient": "Coñac",
+          "amount": 10,
+          "unit": "ml",
+          "isOptional": true
+        },
+        {
+          "ingredient": "Espumante",
+          "amount": 90,
+          "unit": "ml",
+          "note": "o champaña"
+        }
+      ],
+      "garnishes": [
+        "Piel de limón"
+      ]
+    },
+    {
+      "name": "Milano-Torino",
+      "family": "Amargos italianos",
+      "glass": "Vaso corto",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Directo o revuelto. Con hielo, en vaso corto.",
+      "history": "El Campari de Milán y el vermut de Turín. Se servía en el bar de Gaspare Campari en el Milán de 1860 y es el abuelo del Americano y del Negroni.",
+      "ingredients": [
+        {
+          "ingredient": "Campari",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Vermut rojo",
+          "amount": 30,
+          "unit": "ml"
+        }
+      ],
+      "garnishes": [
+        "Piel de naranja"
+      ]
+    },
+    {
+      "name": "Negroni",
+      "family": "Amargos italianos",
+      "glass": "Vaso corto",
+      "technique": "Revuelto",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con hielo, en vaso corto",
+      "history": "Florencia, 1919: el conde Camillo Negroni le pidió al bartender Fosco Scarselli que reforzara su Americano cambiando la soda por gin. Así nació uno de los aperitivos más famosos del mundo.",
+      "ingredients": [
+        {
+          "ingredient": "Gin",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Campari",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Vermut rojo",
+          "amount": 30,
+          "unit": "ml"
+        }
+      ],
+      "garnishes": [
+        "Piel de naranja"
+      ]
+    },
+    {
+      "name": "Americano",
+      "family": "Amargos italianos",
+      "glass": "Vaso largo",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con hielo",
+      "history": "Un Milano-Torino alargado con soda. Se cree que su nombre viene de los turistas estadounidenses que lo pedían en Italia durante la Ley Seca. Es el primer trago que pide James Bond en la novela «Casino Royale».",
+      "ingredients": [
+        {
+          "ingredient": "Campari",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Vermut rojo",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Soda",
+          "note": "para completar"
+        }
+      ],
+      "garnishes": [
+        "Rueda de naranja"
+      ]
+    },
+    {
+      "name": "Boulevardier",
+      "family": "Amargos italianos",
+      "glass": "Copa coupe",
+      "technique": "Revuelto",
+      "isServedOnIce": false,
+      "isChilean": false,
+      "serviceNote": "Sin hielo en coupe (o con hielo en vaso corto)",
+      "history": "El primo whiskero del Negroni. Se atribuye a Erskine Gwynne, editor de la revista «Boulevardier» de París, en los años 20, y aparece en un libro de Harry MacElhone de 1927.",
+      "ingredients": [
+        {
+          "ingredient": "Whisky",
+          "amount": 45,
+          "unit": "ml",
+          "note": "bourbon"
+        },
+        {
+          "ingredient": "Campari",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Vermut rojo",
+          "amount": 30,
+          "unit": "ml"
+        }
+      ],
+      "garnishes": [
+        "Piel de naranja"
+      ]
+    },
+    {
+      "name": "Negroni Sbagliato",
+      "family": "Amargos italianos",
+      "glass": "Copa de vino",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con hielo",
+      "history": "«Sbagliato» significa «equivocado». En el Bar Basso de Milán, en 1972, Mirko Stocchetto habría tomado por error un espumante en lugar del gin al preparar un Negroni. El error se quedó en la carta.",
+      "ingredients": [
+        {
+          "ingredient": "Campari",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Vermut rojo",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Espumante",
+          "amount": 30,
+          "unit": "ml"
+        }
+      ],
+      "garnishes": [
+        "Rueda de naranja"
+      ]
+    },
+    {
+      "name": "Old Fashioned",
+      "family": "Old Fashioned y revueltos",
+      "glass": "Vaso corto",
+      "technique": "Revuelto",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Se revuelve en el mismo vaso con unas gotas de agua. Con hielo, idealmente un cubo grande.",
+      "history": "En 1806 un diario de Nueva York definió el «cocktail» como destilado, azúcar, agua y amargos. Décadas después, cuando los tragos se llenaron de licores, los clientes pedían uno «a la antigua» (old fashioned): esta receta.",
+      "ingredients": [
+        {
+          "ingredient": "Whisky",
+          "amount": 45,
+          "unit": "ml",
+          "note": "bourbon o rye"
+        },
+        {
+          "ingredient": "Azúcar",
+          "amount": 1,
+          "unit": "terrón"
+        },
+        {
+          "ingredient": "Amargo de Angostura",
+          "amount": 2,
+          "unit": "gotas"
+        }
+      ],
+      "garnishes": [
+        "Piel de naranja"
+      ]
+    },
+    {
+      "name": "Manhattan",
+      "family": "Old Fashioned y revueltos",
+      "glass": "Copa coupe",
+      "technique": "Revuelto",
+      "isServedOnIce": false,
+      "isChilean": false,
+      "serviceNote": "Se revuelve con hielo y se cuela a la copa",
+      "history": "Nacido en Nueva York hacia 1870. La historia de que se creó en el Manhattan Club para una fiesta de Jennie Churchill (madre de Winston) es probablemente falsa: ella estaba en Inglaterra en esa fecha.",
+      "ingredients": [
+        {
+          "ingredient": "Whisky",
+          "amount": 50,
+          "unit": "ml",
+          "note": "rye"
+        },
+        {
+          "ingredient": "Vermut rojo",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Amargo de Angostura",
+          "amount": 1,
+          "unit": "gota"
+        }
+      ],
+      "garnishes": [
+        "Cereza"
+      ]
+    },
+    {
+      "name": "Dry Martini",
+      "family": "Old Fashioned y revueltos",
+      "glass": "Copa martini",
+      "technique": "Revuelto",
+      "isServedOnIce": false,
+      "isChilean": false,
+      "serviceNote": "Se revuelve con hielo y se cuela a la copa fría",
+      "history": "Evolucionó del Martinez del siglo XIX, más dulce. Con el tiempo se volvió cada vez más «dry», es decir, con menos vermut. Se revuelve, aunque James Bond lo pidiera agitado.",
+      "ingredients": [
+        {
+          "ingredient": "Gin",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Vermut seco",
+          "amount": 10,
+          "unit": "ml"
+        }
+      ],
+      "garnishes": [
+        "Aceituna"
+      ]
+    },
+    {
+      "name": "Pichuncho",
+      "family": "Old Fashioned y revueltos",
+      "glass": "Vaso corto",
+      "technique": "Revuelto",
+      "isServedOnIce": true,
+      "isChilean": true,
+      "serviceNote": "Con hielo en vaso corto (o sin hielo en copa). La proporción varía según cada barra.",
+      "history": "Un clásico de las barras chilenas: pisco con vermut, a veces llamado «el Manhattan chileno». Fue muy popular en los bares tradicionales del siglo XX y hoy vive un regreso en la coctelería de autor.",
+      "ingredients": [
+        {
+          "ingredient": "Pisco",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Vermut rojo",
+          "amount": 30,
+          "unit": "ml"
+        }
+      ],
+      "garnishes": [
+        "Piel de limón"
+      ]
+    },
+    {
+      "name": "Ruso Negro",
+      "family": "Clásicos modernos",
+      "glass": "Vaso corto",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con hielo, en vaso corto",
+      "history": "Se atribuye a Gustave Tops, bartender del Hotel Metropole de Bruselas, que lo habría creado en 1949 para Perle Mesta, entonces embajadora de Estados Unidos en Luxemburgo. En inglés es el Black Russian: el nombre juega con el vodka y su color oscuro.",
+      "ingredients": [
+        {
+          "ingredient": "Vodka",
+          "amount": 50,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Licor de café",
+          "amount": 20,
+          "unit": "ml"
+        }
+      ],
+      "garnishes": []
+    },
+    {
+      "name": "Ruso Blanco",
+      "family": "Clásicos modernos",
+      "glass": "Vaso corto",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con hielo, en vaso corto, con la crema flotando arriba.",
+      "history": "Es un Ruso Negro con crema (en inglés, White Russian). Aparece impreso en Estados Unidos a mediados de los años 60, y la película «El gran Lebowski» (1998) lo convirtió en ícono: es el trago que El Nota toma una y otra vez.",
+      "ingredients": [
+        {
+          "ingredient": "Vodka",
+          "amount": 50,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Licor de café",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Crema",
+          "amount": 30,
+          "unit": "ml",
+          "note": "fresca"
+        }
+      ],
+      "garnishes": []
+    },
+    {
+      "name": "Espresso Martini",
+      "family": "Clásicos modernos",
+      "glass": "Copa martini",
+      "technique": "Agitado",
+      "isServedOnIce": false,
+      "isChilean": false,
+      "serviceNote": "Se bate fuerte con hielo y se cuela",
+      "history": "Londres, años 80: según la leyenda, una clienta le pidió a Dick Bradsell un trago que la despertara y a la vez la pusiera alegre. Él mezcló vodka con espresso recién hecho. Hoy es uno de los cócteles más pedidos del mundo.",
+      "ingredients": [
+        {
+          "ingredient": "Vodka",
+          "amount": 50,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Café espresso",
+          "amount": 30,
+          "unit": "ml",
+          "note": "recién hecho"
+        },
+        {
+          "ingredient": "Licor de café",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Azúcar",
+          "note": "como jarabe simple, a gusto",
+          "isOptional": true
+        }
+      ],
+      "garnishes": [
+        "Granos de café"
+      ]
+    },
+    {
+      "name": "Piscola",
+      "family": "Highballs",
+      "glass": "Vaso largo",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": true,
+      "serviceNote": "Con mucho hielo, en vaso largo",
+      "history": "El trago más pedido de Chile y el destino más común del pisco chileno. La proporción la dicta cada uno, y en la fiesta se mide «en dedos». El 15 de mayo se celebra en Chile el Día del Pisco.",
+      "ingredients": [
+        {
+          "ingredient": "Pisco",
+          "amount": 60,
+          "unit": "ml",
+          "note": "hasta 90 ml"
+        },
+        {
+          "ingredient": "Bebida cola",
+          "note": "para completar"
+        }
+      ],
+      "garnishes": []
+    },
+    {
+      "name": "Cuba Libre",
+      "family": "Highballs",
+      "glass": "Vaso largo",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con hielo, en vaso largo",
+      "history": "La Habana, hacia 1900, después de la guerra de independencia: soldados estadounidenses mezclaron ron con la nueva Coca-Cola y brindaron por una «Cuba libre». Sin el limón, es solo un ron-cola.",
+      "ingredients": [
+        {
+          "ingredient": "Ron",
+          "amount": 50,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Bebida cola",
+          "amount": 120,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Limón",
+          "amount": 10,
+          "unit": "ml",
+          "note": "jugo"
+        },
+        {
+          "ingredient": "Azúcar",
+          "amount": 1,
+          "unit": "cdta"
+        },
+        {
+          "ingredient": "Amargo de Angostura",
+          "amount": 2,
+          "unit": "gotas"
+        }
+      ],
+      "garnishes": [
+        "Gajo de limón"
+      ]
+    },
+    {
+      "name": "Fernet con cola",
+      "family": "Highballs",
+      "glass": "Vaso largo",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con hielo, en vaso largo",
+      "history": "El Fernet nació en Milán en 1845 como amargo medicinal. En el Cono Sur se transformó en ícono con cola: en Argentina es casi religión y en Chile es un clásico de carrete.",
+      "ingredients": [
+        {
+          "ingredient": "Fernet",
+          "amount": 50,
+          "unit": "ml",
+          "note": "hasta 70 ml"
+        },
+        {
+          "ingredient": "Bebida cola",
+          "note": "para completar"
+        }
+      ],
+      "garnishes": []
+    },
+    {
+      "name": "Gin Tonic",
+      "family": "Highballs",
+      "glass": "Copa balón",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con mucho hielo",
+      "history": "Los británicos en la India tomaban quinina contra la malaria; para disimular su amargor la mezclaron con agua, azúcar, limón… y gin. Dato: la tónica brilla bajo luz ultravioleta gracias a la quinina.",
+      "ingredients": [
+        {
+          "ingredient": "Gin",
+          "amount": 50,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Agua tónica",
+          "amount": 150,
+          "unit": "ml"
+        }
+      ],
+      "garnishes": [
+        "Piel de limón"
+      ]
+    },
+    {
+      "name": "Destornillador",
+      "family": "Highballs",
+      "glass": "Vaso largo",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": false,
+      "serviceNote": "Con hielo, en vaso largo",
+      "history": "Se cuenta que trabajadores petroleros estadounidenses en el Golfo Pérsico, en los años 50, revolvían el vodka con el jugo usando un destornillador. Simple, pero un highball de manual.",
+      "ingredients": [
+        {
+          "ingredient": "Vodka",
+          "amount": 50,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Jugo de naranja",
+          "amount": 100,
+          "unit": "ml"
+        }
+      ],
+      "garnishes": [
+        "Rueda de naranja"
+      ]
+    },
+    {
+      "name": "Terremoto",
+      "family": "Clásicos chilenos",
+      "glass": "Vaso grande",
+      "technique": "Directo",
+      "isServedOnIce": false,
+      "isChilean": true,
+      "serviceNote": "Sin hielo: lo enfría el helado de piña. Se sirve en vaso de medio litro.",
+      "history": "El trago de fonda por excelencia, asociado a La Piojera, bar tradicional de Santiago. Se cuenta que tras el terremoto de 1985 unos periodistas extranjeros lo probaron y dijeron que era un verdadero terremoto. Si pides otro más chico, es una «réplica».",
+      "ingredients": [
+        {
+          "ingredient": "Pipeño",
+          "amount": 300,
+          "unit": "ml",
+          "note": "o vino blanco dulce"
+        },
+        {
+          "ingredient": "Helado de piña",
+          "amount": 1,
+          "unit": "bola",
+          "note": "hasta 2 bolas"
+        },
+        {
+          "ingredient": "Granadina",
+          "note": "un chorrito"
+        }
+      ],
+      "garnishes": []
+    },
+    {
+      "name": "Ponche a la romana",
+      "family": "Clásicos chilenos",
+      "glass": "Copa de vino",
+      "technique": "Directo",
+      "isServedOnIce": false,
+      "isChilean": true,
+      "serviceNote": "Sin hielo: lo enfría el helado. Se sirve en copa o ponchera.",
+      "history": "Infaltable en las celebraciones de Año Nuevo en Chile: espumante con helado de piña, servido en ponchera. Su nombre recuerda al «punch à la romaine» europeo del siglo XIX, que incluso aparece en el menú del Titanic.",
+      "ingredients": [
+        {
+          "ingredient": "Espumante",
+          "amount": 1,
+          "unit": "botella"
+        },
+        {
+          "ingredient": "Helado de piña",
+          "amount": 0.5,
+          "unit": "l"
+        }
+      ],
+      "garnishes": []
+    },
+    {
+      "name": "Cola de mono",
+      "family": "Clásicos chilenos",
+      "glass": "Vaso largo",
+      "technique": "Preparación cocida",
+      "isServedOnIce": false,
+      "isChilean": true,
+      "serviceNote": "Se cuece, se enfría y se sirve bien helada, sin hielo.",
+      "history": "El trago navideño de Chile. La leyenda más contada: el presidente Pedro Montt, apodado «el Mono», habría dejado su revólver Colt en una fiesta, y del «Colt de Montt» saldría «cola de mono». Hay otras versiones y ninguna está comprobada.",
+      "ingredients": [
+        {
+          "ingredient": "Leche",
+          "amount": 1,
+          "unit": "l"
+        },
+        {
+          "ingredient": "Aguardiente",
+          "amount": 250,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "Café espresso",
+          "amount": 2,
+          "unit": "cda"
+        },
+        {
+          "ingredient": "Azúcar",
+          "note": "a gusto"
+        },
+        {
+          "ingredient": "Canela",
+          "note": "con clavo de olor y cáscara de naranja"
+        }
+      ],
+      "garnishes": [
+        "Canela"
+      ]
+    },
+    {
+      "name": "Jote",
+      "family": "Clásicos chilenos",
+      "glass": "Vaso grande",
+      "technique": "Directo",
+      "isServedOnIce": true,
+      "isChilean": true,
+      "serviceNote": "Con hielo",
+      "history": "El trago universitario chileno por excelencia. Se dice que su nombre viene del jote, el buitre de plumaje negro, por su color oscuro. En España su pariente es el kalimotxo.",
+      "ingredients": [
+        {
+          "ingredient": "Vino tinto",
+          "amount": 1,
+          "unit": "parte"
+        },
+        {
+          "ingredient": "Bebida cola",
+          "amount": 1,
+          "unit": "parte"
+        }
+      ],
+      "garnishes": []
+    },
+    {
+      "name": "Borgoña",
+      "family": "Clásicos chilenos",
+      "glass": "Jarra",
+      "technique": "Macerado",
+      "isServedOnIce": false,
+      "isChilean": true,
+      "serviceNote": "Bien frío, en jarra",
+      "history": "Clásico del verano chileno y de las fiestas: vino tinto con frutillas maceradas y un poco de azúcar, servido bien frío en jarra. Su nombre evoca la región francesa de Borgoña, famosa por sus tintos.",
+      "ingredients": [
+        {
+          "ingredient": "Vino tinto",
+          "amount": 1,
+          "unit": "botella"
+        },
+        {
+          "ingredient": "Frutillas",
+          "amount": 1,
+          "unit": "taza",
+          "note": "picadas"
+        },
+        {
+          "ingredient": "Azúcar",
+          "note": "a gusto"
+        }
+      ],
+      "garnishes": []
+    }
+  ]
+}
