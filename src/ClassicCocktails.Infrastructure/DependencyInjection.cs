@@ -1,5 +1,7 @@
-﻿using ClassicCocktails.Infrastructure.Persistence;
+﻿using ClassicCocktails.Application.IRepositories;
+using ClassicCocktails.Infrastructure.Persistence;
 using ClassicCocktails.Infrastructure.Persistence.Seed;
+using ClassicCocktails.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using System;
@@ -18,6 +20,8 @@ namespace ClassicCocktails.Infrastructure
                        .UseSeeding((context, _) => ClassicCocktailsSeeder.Seed(context))
                        .UseAsyncSeeding((context, _, cancellationToken) =>
                             ClassicCocktailsSeeder.SeedAsync(context, cancellationToken)));
+
+            services.AddScoped<ICocktailRepository, CocktailRepository>();
 
             return services;
         }

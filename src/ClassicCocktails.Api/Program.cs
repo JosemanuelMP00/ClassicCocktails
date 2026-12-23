@@ -1,3 +1,4 @@
+using ClassicCocktails.Application;
 using ClassicCocktails.Infrastructure;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -6,6 +7,7 @@ var builder = WebApplication.CreateBuilder(args);
 var connectionString = builder.Configuration.GetConnectionString("ClassicCocktails")
     ?? throw new InvalidOperationException("Connection String 'ClassicCocktails' not found. Configure it with User Secrets ");
 
+builder.Services.AddApplication();
 builder.Services.AddInfrastructure(connectionString);
 
 builder.Services.AddControllers();
