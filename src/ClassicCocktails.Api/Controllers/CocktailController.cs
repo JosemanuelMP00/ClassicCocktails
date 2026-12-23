@@ -1,6 +1,5 @@
 ﻿using ClassicCocktails.Application.DTOs;
 using ClassicCocktails.Application.UseCases.Cocktails;
-using ClassicCocktails.Domain.Entities;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ClassicCocktails.Api.Controllers
@@ -27,7 +26,7 @@ namespace ClassicCocktails.Api.Controllers
         }
 
         [HttpGet("{id:int}")]
-        public async Task<ActionResult<Cocktail>> GetById(int id, CancellationToken cancellationToken) 
+        public async Task<ActionResult<CocktailDetailDto>> GetById(int id, CancellationToken cancellationToken) 
         {
             var cocktail = await _getById.ExecuteAsync(id, cancellationToken);
 
@@ -36,7 +35,7 @@ namespace ClassicCocktails.Api.Controllers
                 return NotFound();
             }
 
-            return cocktail;
+            return Ok(cocktail);
         }
     }
 }

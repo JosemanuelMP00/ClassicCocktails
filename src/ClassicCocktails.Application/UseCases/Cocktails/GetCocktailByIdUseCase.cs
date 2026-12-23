@@ -1,5 +1,5 @@
-﻿using ClassicCocktails.Application.IRepositories;
-using ClassicCocktails.Domain.Entities;
+﻿using ClassicCocktails.Application.DTOs;
+using ClassicCocktails.Application.IRepositories;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -15,7 +15,7 @@ namespace ClassicCocktails.Application.UseCases.Cocktails
             _cocktailRepository = cocktailRepository;
         }
 
-        public async Task<Cocktail?> ExecuteAsync(int id, CancellationToken cancellationToken) 
+        public async Task<CocktailDetailDto?> ExecuteAsync(int id, CancellationToken cancellationToken) 
         {
             return await _cocktailRepository.GetByIdAsync(id, cancellationToken);
         }
