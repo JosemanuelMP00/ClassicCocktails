@@ -1,4 +1,5 @@
-﻿using ClassicCocktails.Application.UseCases.Cocktails;
+﻿using ClassicCocktails.Application.UseCases.Categories;
+using ClassicCocktails.Application.UseCases.Cocktails;
 using Microsoft.Extensions.DependencyInjection;
 using System;
 using System.Collections.Generic;
@@ -12,6 +13,8 @@ namespace ClassicCocktails.Application
         {
             services.AddScoped<GetAllCocktailsUseCase>();
             services.AddScoped<GetCocktailByIdUseCase>();
+
+            services.AddScoped<GetAllCategoriesUseCase>();
 
             return services;
         }

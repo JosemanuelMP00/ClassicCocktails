@@ -22,6 +22,7 @@ namespace ClassicCocktails.Infrastructure
                             ClassicCocktailsSeeder.SeedAsync(context, cancellationToken)));
 
             services.AddScoped<ICocktailRepository, CocktailRepository>();
+            services.AddScoped<ICategoryRepository, CategoryRepository>();
 
             return services;
         }
