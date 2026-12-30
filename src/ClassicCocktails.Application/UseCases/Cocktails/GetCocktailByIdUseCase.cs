@@ -1,4 +1,4 @@
-﻿using ClassicCocktails.Application.DTOs;
+﻿using ClassicCocktails.Application.DTOs.Cocktails;
 using ClassicCocktails.Application.IRepositories;
 using System;
 using System.Collections.Generic;

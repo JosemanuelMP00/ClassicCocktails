@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace ClassicCocktails.Application.DTOs
+namespace ClassicCocktails.Application.DTOs.Cocktails
 {
     public sealed record CocktailIngredientDto
     {
