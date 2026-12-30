@@ -1,4 +1,4 @@
-﻿using ClassicCocktails.Application.DTOs;
+﻿using ClassicCocktails.Application.DTOs.Cocktails;
 using ClassicCocktails.Application.UseCases.Cocktails;
 using Microsoft.AspNetCore.Mvc;
 

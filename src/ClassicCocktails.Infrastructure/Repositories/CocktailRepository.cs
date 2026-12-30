@@ -1,4 +1,4 @@
-﻿using ClassicCocktails.Application.DTOs;
+﻿using ClassicCocktails.Application.DTOs.Cocktails;
 using ClassicCocktails.Application.IRepositories;
 using ClassicCocktails.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
